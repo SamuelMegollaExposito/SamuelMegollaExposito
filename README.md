@@ -1,18 +1,18 @@
-### Hola, soy Samuel Megolla Expósito 👋
+### Hi there, I'm Samuel Megolla Expósito 👋
 
-- 🎓 Estudiante de último año de **Ingeniería Informática** en la Universidad de La Laguna (ULL).
-- 💻 Apasionado por el desarrollo de sistemas, redes, algoritmos y arquitectura de software.
+- 🎓 Final-year **Computer Engineering** student at the University of La Laguna (ULL).
+- 💻 Passionate about systems programming, networking, algorithms, and software architecture.
 
 ---
 
-### 💻 Lenguajes de Programación
+### 💻 Programming Languages
 <p align="left">
   <a href="https://skillicons.dev">
     <img src="https://skillicons.dev/icons?i=cpp,c,cs,ruby,bash,python,ts,html,css,mysql" />
   </a>
 </p>
 
-### 🛠️ Herramientas y Tecnologías
+### 🛠️ Tools & Technologies
 <p align="left">
   <a href="https://skillicons.dev">
     <img src="https://skillicons.dev/icons?i=git,github,linux,cmake,docker,vscode,figma,unity" />
@@ -21,7 +21,7 @@
 
 ---
 
-### 🌐 Contacto y Redes
+### 🌐 Contact & Socials
 <p align="left">
   <a href="https://www.linkedin.com/in/samuel-megolla-973818455/" target="_blank">
     <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" />
